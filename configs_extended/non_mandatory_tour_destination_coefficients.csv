@@ -1,9 +1,11 @@
 coefficient_name,value,constrain
 coef_mode_logsum,0.4017909721771055,F
 coef_escort_dist_0_2,-0.5314655271557973,F
+coef_shopping_dist_0_2,0.0,F
 coef_eatout_dist_0_2,-0.5609,F
 coef_eatout_social_0_2,-0.5748200472022056,F
 #coef_eatout_dist_0_2,-0.7841,F
+coef_othmaint_dist_0_2,0.0,F
 coef_othdiscr_dist_0_2,-0.1677,F
 coef_escort_dist_2_5,-0.8671,F
 coef_shopping_dist_2_5,-0.886642697930849,F
