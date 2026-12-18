@@ -99,3 +99,6 @@ util_escort_tour_duration_constants_6_to_7_hours,Escort Tour Duration Constants 
 util_escort_tour_duration_constants_8_to_10_hours,Escort Tour Duration Constants -- 8 to 10 hours,@(_is_escort) * (df.duration > 7) * (df.duration < 11),coef_escort_tour_duration_constants_8_to_10_hours
 util_escort_tour_duration_constants_11_to_13_hours,Escort Tour Duration Constants -- 11 to 13 hours,@(_is_escort) * (df.duration > 10) * (df.duration < 14),coef_escort_tour_duration_constants_11_to_13_hours
 util_escort_tour_duration_constants_14_to_18_hours,Escort Tour Duration Constants -- 14 to 18 hours,@(_is_escort) * (df.duration > 13) * (df.duration < 19),coef_escort_tour_duration_constants_14_to_18_hours
+util_outbound_school_escort_tour_start,Outbound school escort tours must match the start time of the escort tour,is_outbound_school_escort_tour & (start != school_escort_tour_start),coef_unavailable
+util_outbound_school_escort_tour_next_start,Outbound school escort tours must end before next escort tour start,is_outbound_school_escort_tour & (end > school_escort_tour_next_start) & (school_escort_tour_next_start > 0),coef_unavailable
+util_inbound_school_escort_tour_end,Inbound school escort tours must match the end time of the escort tour,is_inbound_school_escort_tour & (end != school_escort_tour_end),coef_unavailable

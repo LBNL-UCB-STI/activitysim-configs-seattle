@@ -41,3 +41,6 @@ No stops if tour mode is driveTransit,tour_mode_is_drive_transit,,-999,-999,-999
 Alternative specific constant for outbound stops,1,,,,,-2.628,-2.628,-2.628,-2.628,-3.741,-3.741,-3.741,-3.741,-4.981,-4.981,-4.981,-4.981
 Alternative specific constant for return  stops,1,,-2.003,-3.510,-3.677,,-2.003,-3.510,-3.677,,-2.003,-3.510,-3.677,,-2.003,-3.510,-3.677
 Alternative specific constant for the total number of stops,1,,,0,0,,0,0,1.272,0,0,1.272,1.871,0,1.272,1.871,1.871
+# No stops for half tour that includes school escorting,,,,,,,,,,,,,,,,,
+Do not allow stops for school escort half-tour -- outbound,is_outbound_school_escort,,,,,-999,-999,-999,-999,-999,-999,-999,-999,-999,-999,-999,-999
+Do not allow stops for school escort half-tour -- inbound,is_inbound_school_escort,,-999,-999,-999,,-999,-999,-999,,-999,-999,-999,,-999,-999,-999

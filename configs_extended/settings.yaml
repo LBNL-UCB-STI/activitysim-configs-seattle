@@ -253,9 +253,6 @@ checkpoints: True
 
 models:
   ### mp_initialize step
-  ## Disaggregate Accessibility steps
-  - initialize_proto_population # Separate step so proto tables can be split for multiprocess.
-  - compute_disaggregate_accessibility
   - initialize_landuse
   - initialize_households
   - compute_accessibility
@@ -267,6 +264,7 @@ models:
   - cdap_simulate
   - mandatory_tour_frequency
   - mandatory_tour_scheduling
+  - school_escorting
   - joint_tour_frequency
   - joint_tour_composition
   - joint_tour_participation
@@ -293,7 +291,7 @@ models:
 
 multiprocess_steps:
   - name: mp_initialize
-    begin: initialize_proto_population
+    begin: initialize_landuse
   - name: mp_households
     begin: school_location
     slice:

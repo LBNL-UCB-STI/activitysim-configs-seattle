@@ -15,6 +15,14 @@ coef_ivt_othmaint_social,-0.022190575093505152,F
 coef_ivt_work,-0.025666207263240814,F
 coef_ivt_univ_school,-0.03452381800022829,F
 coef_ivt_escort_shopping_eatout_othdiscr_atwork,-0.0373066687556159,F
+coef_ivt_walk_short_othmaint_social,-0.022190575093505152,F
+coef_ivt_walk_short_work,-0.025666207263240814,F
+coef_ivt_walk_short_univ_school,-0.03452381800022829,F
+coef_ivt_walk_short_escort_shopping_eatout_othdiscr_atwork,-0.0373066687556159,F
+coef_ivt_walk_long_othmaint_social,-0.022190575093505152,F
+coef_ivt_walk_long_work,-0.025666207263240814,F
+coef_ivt_walk_long_univ_school,-0.03452381800022829,F
+coef_ivt_walk_long_escort_shopping_eatout_othdiscr_atwork,-0.0373066687556159,F
 #,,
 coef_age1619_da,0,F
 coef_age010_trn,0,F
@@ -250,7 +258,7 @@ coef_ride_hail_ASC_walk_transit,0,True
 coef_sov_ASC_rh_school,-5.6549,F
 coef_sov_ASC_rh_univ,-6.6490,F
 coef_sov_ASC_rh_work_atwork,-7,T
-coef_sov_ASC_rh_escort_shopping_eatout_othmaint_social_othdiscr,0,T
+coef_sov_ASC_rh_escort_shopping_eatout_othmaint_social_othdiscr,-7.0,T
 coef_sov_ASC_sr2_work_univ_school_shopping_eatout_othmaint_social_othdiscr_atwork,-999,T
 coef_sov_ASC_sr2_escort,0,T
 coef_sov_ASC_sr3p_work_univ_school_shopping_eatout_othmaint_social_othdiscr_atwork,-999,T

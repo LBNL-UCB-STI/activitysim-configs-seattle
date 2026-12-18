@@ -31,6 +31,13 @@ SIMULATE_CHOOSER_COLUMNS:
 
 LOGSUM_SETTINGS: tour_mode_choice.yaml
 
+annotate_tours:
+  SPEC: annotate_non_mandatory_destination
+  DF: df
+  TABLES:
+    - tours
+    - school_escort_tours
+
 # model-specific logsum-related settings
 CHOOSER_ORIG_COL_NAME: home_zone_id
 ALT_DEST_COL_NAME: alt_dest

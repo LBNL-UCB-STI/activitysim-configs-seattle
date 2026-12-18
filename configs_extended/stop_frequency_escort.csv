@@ -44,3 +44,6 @@ Alternative specific constant for the total number of stops,~is_joint,,,0,0,,0,0
 Alternative specific constant for outbound stops on joint tours,is_joint,,,,,-1.783,-1.783,-1.783,-1.783,-4.067,-4.067,-4.067,-4.067,-4.998,-4.998,-4.998,-4.998
 Alternative specific constant for return  stops on joint tours,is_joint,,-1.329,-2.796,-3.379,,-1.329,-2.796,-3.379,,-1.329,-2.796,-3.379,,-1.329,-2.796,-3.379
 Alternative specific constant for the total number of stops on joint tours,is_joint,,,0,0,,0,0,0.518,0,0,0.518,1.497,0,0.518,1.497,1.497
+# No stops for half tour that includes school escorting,,,,,,,,,,,,,,,,,
+Do not allow stops for school escort half-tour -- outbound,is_outbound_school_escort,,,,,-999,-999,-999,-999,-999,-999,-999,-999,-999,-999,-999,-999
+Do not allow stops for school escort half-tour -- inbound,is_inbound_school_escort,,-999,-999,-999,,-999,-999,-999,,-999,-999,-999,,-999,-999,-999
