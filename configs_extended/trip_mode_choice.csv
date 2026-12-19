@@ -304,8 +304,8 @@ util_joint_Ride_Hail_tour_mode_ASC_ride_hail_taxi,joint - Ride Hail tour mode AS
 util_joint_Ride_Hail_tour_mode_ASC_ride_hail_single,joint - Ride Hail tour mode ASC -- ride hail,@(df.is_joint & df.tour_mode_is_ride_hail),,,,,,,,,,,,,,,,joint_ride_hail_ASC_tnc_single,
 util_joint_Ride_Hail_tour_mode_ASC_ride_hail_shared,joint - Ride Hail tour mode ASC -- ride hail,@(df.is_joint & df.tour_mode_is_ride_hail),,,,,,,,,,,,,,,,,joint_ride_hail_ASC_tnc_shared
 #,#,,,,,,,,,,,,,,,,,,,,,,
-util_Walk_not_available_for_long_distances,Walk not available for long distances,@df.tour_mode_is_walk & (od_skims['DISTWALK'] > 3),,,,,,,-999,,,,,,,,,,
-util_Bike_not_available_for_long_distances,Bike not available for long distances,@df.tour_mode_is_walk & (od_skims['DISTBIKE'] > 8),,,,,,,,-999,,,,,,,,,
+util_Walk_not_available_for_long_distances,Walk not available for long distances,@od_skims['DISTWALK'] > 3,,,,,,,-999,,,,,,,,,,
+util_Bike_not_available_for_long_distances,Bike not available for long distances,@od_skims['DISTBIKE'] > 8,,,,,,,,-999,,,,,,,,,
 util_origin_density_index,Origin density index,@origin_density_applied*(origin_density_index_multiplier*df.origin_density_index).clip(origin_density_index_max),,,,,,,coef_ivt,coef_ivt,coef_ivt,coef_ivt,coef_ivt,,,,,coef_ivt,coef_ivt
 util_adjust_tnc_shared,TNC shared adjustment,@adjust_tnc_shared,,,,,,,,,,,,,,,,,coef_ivt
 util_one_or_more_school_escort,No SOV if on school escort tour,(num_escortees >= 1),-999,-999,,,,,,,,,,,,,,,
