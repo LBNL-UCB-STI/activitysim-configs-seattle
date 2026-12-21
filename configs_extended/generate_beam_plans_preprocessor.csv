@@ -21,9 +21,9 @@ Description,Target,Expression
 ,SHARED3PAY_TIME,"np.where(SHARED3PAY, odt_skims['HOV3TOLL_TIME'], 0.0)"
 ,SHARED3PAY_COST,"np.where(SHARED3PAY, ((odt_skims['HOV3TOLL_BTOLL'] + odt_skims['HOV3TOLL_VTOLL']) / 2.50 + 18.29 * odt_skims['HOV3TOLL_DIST']) / 100.0, 0.0)"
 ,WALK,((trips.trip_mode == 'WALK'))
-,WALK_TIME,"np.where(WALK, od_skims['DISTWALK'] / 3.0 * 60.0, 0.0)"
+,WALK_TIME,"np.where(WALK, np.where(od_skims['DISTWALK'] > 0, od_skims['DISTWALK'], distance) / 3.0 * 60.0, 0.0)"
 ,BIKE,((trips.trip_mode == 'BIKE'))
-,BIKE_TIME,"np.where(BIKE, od_skims['DISTBIKE'] / 12.0 * 60.0, 0.0)"
+,BIKE_TIME,"np.where(BIKE, np.where(od_skims['DISTBIKE'] > 0, od_skims['DISTBIKE'], distance) / 12.0 * 60.0, 0.0)"
 ,TAXI,((trips.trip_mode == 'TAXI'))
 ,TAXI_TIME,"np.where(TAXI, odt_skims['HOV2TOLL_TIME'] + odt_skims['RH_SOLO_WAIT'], 0.0)"
 ,TAXI_COST,"np.where(TAXI, 2.20 + odt_skims['HOV2TOLL_DIST'] * 2.30 + odt_skims['HOV2TOLL_TIME'] * 0.10 + (odt_skims['HOV2TOLL_BTOLL'] + odt_skims['HOV2TOLL_VTOLL']) / 100.0, 0.0)"
